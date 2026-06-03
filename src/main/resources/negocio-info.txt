@@ -1,0 +1,37 @@
+=== HOTEL & RESTAURANTE "EL MIRADOR" ===
+
+--- HABITACIONES DISPONIBLES ---
+- Habitación Simple: 1 cama individual, baño privado, TV, WiFi. Precio: $80/noche.
+- Habitación Doble: 1 cama doble, baño privado, TV, WiFi, vista al jardín. Precio: $120/noche.
+- Suite Junior: 1 cama king, sala de estar, jacuzzi, minibar. Precio: $200/noche.
+- Suite Presidencial: 2 habitaciones, sala, comedor privado, terraza. Precio: $350/noche.
+
+Disponibilidad actual: Simple (3 disponibles), Doble (2 disponibles), Suite Junior (1 disponible).
+La Suite Presidencial no está disponible esta semana.
+
+--- RESTAURANTE ---
+- Capacidad total: 60 personas.
+- Mesas disponibles hoy: 8 mesas para 2 personas, 4 mesas para 4 personas, 2 mesas grupales (8 personas).
+- Horario: Desayuno 7am-10am | Almuerzo 12pm-3pm | Cena 7pm-10pm.
+- Especialidad: Comida mediterránea y peruana.
+- Reservas: Se recomienda reservar con 2 horas de anticipación para cenas.
+
+--- SERVICIOS ---
+- Piscina: Abierta de 8am a 8pm, incluida en todas las habitaciones.
+- Spa: Disponible previa reserva. Masajes desde $40/hora.
+- Estacionamiento: Gratuito para huéspedes.
+- Lavandería: Servicio disponible de 8am a 6pm. Costo por bolsa: $10.
+- Room Service: Disponible las 24 horas.
+
+--- POLÍTICAS ---
+- Check-in: 3:00 pm
+- Check-out: 12:00 pm
+- Mascotas: No se permiten mascotas.
+- Cancelación: Gratuita hasta 24 horas antes de la llegada.
+- Pago: Efectivo, tarjetas de crédito/débito y transferencia bancaria.
+
+--- CONTACTO ---
+- Teléfono: +51 056 123456
+- WhatsApp: +51 987 654321
+- Email: reservas@elmirador.com
+- Dirección: Av. Los Libertadores 245, Ica, Perú
